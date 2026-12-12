@@ -1,7 +1,7 @@
 {
-  "giornata": 15,
+  "giornata": 16,
   "stagione": "2026-27",
-  "pronta": true,
-  "inizio": "2026-12-11T20:45:00+01:00",
-  "scadenza": "2026-12-11T20:44:00+01:00"
+  "pronta": false,
+  "inizio": "2026-12-18T18:30:00+01:00",
+  "scadenza": "2026-12-18T18:29:00+01:00"
 }
